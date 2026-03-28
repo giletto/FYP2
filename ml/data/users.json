@@ -1,0 +1,44 @@
+{
+  "users": [
+    {
+      "id": "a974a55083ac25b6",
+      "fullName": "Adam Rahman",
+      "email": "adamrahman084@gmail.com",
+      "passwordHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "company": "",
+      "role": "Business Owner",
+      "token": "d3596c31b99dee891677e643f30673b3f7849af2754bfa82",
+      "createdAt": "2026-03-15T23:51:43.713246"
+    },
+    {
+      "id": "633001dcf6e8900e",
+      "fullName": "Aqil Rusyaidi",
+      "email": "aqilrus@gmail.com",
+      "passwordHash": "fa343d6e5d3e4330fdb5b68fa0aeb5dbbd37572a613a85063d5264976371f4a7",
+      "company": "",
+      "role": "Business Owner",
+      "token": "a312f09bab4ea39783830727abb467e3ec04f1ecb4d0e8c1",
+      "createdAt": "2026-03-15T23:57:08.394715"
+    },
+    {
+      "id": "70325951cba24bcf",
+      "fullName": "raymond",
+      "email": "raymond@gmaial.com",
+      "passwordHash": "cb9ae15067fdda9c46d6b023e0e07c1e9e46fabaff95d56c0a7e18e9ba01bfaf",
+      "company": "",
+      "role": "Business Owner",
+      "token": "e7ba40e3b8034143a4276c68b0c9e5c75bf4483a66359e9f",
+      "createdAt": "2026-03-16T05:10:56.285781"
+    },
+    {
+      "id": "c5e86723b402eb4d",
+      "fullName": "TAN",
+      "email": "tan@gmail.com",
+      "passwordHash": "ce004933fcf31e8456df4485c4e5c3171ff91d518d2a0b45c3ec4b6a5d683974",
+      "company": "",
+      "role": "Business Owner",
+      "token": "b29a74e567a9f193fd36249fa1ba53f38db32adcee0753ec",
+      "createdAt": "2026-03-16T10:15:58.903672"
+    }
+  ]
+}

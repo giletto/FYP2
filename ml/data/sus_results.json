@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Analytics User",
+    "role": "Business Owner",
+    "responses": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      4,
+      4,
+      5
+    ],
+    "score": 50.0,
+    "grade": "Acceptable",
+    "comments": "",
+    "submitted_at": "2026-03-15T05:48:17.294799"
+  },
+  {
+    "name": "Analytics User",
+    "role": "Business Owner",
+    "responses": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      4,
+      4,
+      5
+    ],
+    "score": 50.0,
+    "grade": "Acceptable",
+    "comments": "",
+    "submitted_at": "2026-03-15T05:48:18.372131"
+  },
+  {
+    "name": "Analytics User",
+    "role": "Business Owner",
+    "responses": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      4,
+      4,
+      5
+    ],
+    "score": 50.0,
+    "grade": "Acceptable",
+    "comments": "",
+    "submitted_at": "2026-03-15T05:48:18.499636"
+  },
+  {
+    "name": "Analytics User",
+    "role": "Business Owner",
+    "responses": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "score": 50.0,
+    "grade": "Acceptable",
+    "comments": "",
+    "submitted_at": "2026-03-15T05:48:47.602863"
+  },
+  {
+    "name": "Analytics User",
+    "role": "Business Owner",
+    "responses": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "score": 50.0,
+    "grade": "Acceptable",
+    "comments": "",
+    "submitted_at": "2026-03-15T05:48:50.844077"
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "results": [
+    {
+      "name": "Adam Rahman",
+      "role": "Business Owner",
+      "responses": [
+        5,
+        1,
+        5,
+        1,
+        5,
+        1,
+        2,
+        2,
+        4,
+        2
+      ],
+      "score": 85.0,
+      "grade": "Excellent",
+      "comments": "",
+      "submitted_at": "2026-03-16T10:14:20.173386"
+    },
+    {
+      "name": "Adam Rahman",
+      "role": "Business Owner",
+      "responses": [
+        5,
+        1,
+        5,
+        1,
+        5,
+        1,
+        2,
+        2,
+        4,
+        2
+      ],
+      "score": 85.0,
+      "grade": "Excellent",
+      "comments": "",
+      "submitted_at": "2026-03-16T10:14:20.980797"
+    }
+  ]
+}
